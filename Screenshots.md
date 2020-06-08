@@ -1,6 +1,6 @@
 # OrcaStars App (Beta) Screenshots
 ## Main Menu
-![Main Menu]<img src="https://github.com/MobileApps-Cascadia/orca-stars-ios/blob/develop/Assets/Images/MainScene.png" alt="Main Screen" width="273" height="498">
+![Main Menu]<img src="https://github.com/MobileApps-Cascadia/orca-stars-ios/blob/develop/Assets/Images/MainScene.png" alt="Main Screen" width="250" height="500">
 ## About Menu
 ![About Menu]<img src="https://github.com/MobileApps-Cascadia/orca-stars-ios/blob/develop/Assets/Images/AboutUs.png" alt="About Us" width="273" height="498">
 ## Restaurants List
