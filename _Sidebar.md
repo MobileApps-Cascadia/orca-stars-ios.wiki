@@ -1,4 +1,4 @@
-![OrcaStars App logo](https://github.com/MobileApps-Cascadia/orca-stars-ios/blob/develop/OrcaStars/app/src/main/res/drawable/orca_stars48.png)
+![OrcaStars App logo](https://github.com/MobileApps-Cascadia/orca-stars-ios/blob/develop/Assets/Icons/orca_stars.png)
 ### OrcaStars
 
 ***
@@ -19,3 +19,4 @@
 * [User Scenarios](https://github.com/MobileApps-Cascadia/orca-stars-ios/wiki/User-Scenarios)
 * [View Elements](https://github.com/MobileApps-Cascadia/orca-stars-ios/wiki/View-Element-Definitions)
 ### User Testing
+* [Testing Information](https://github.com/MobileApps-Cascadia/orca-stars-ios/wiki/User-Testing-Information)
