@@ -17,6 +17,3 @@
 * [Project Charter](https://github.com/MobileApps-Cascadia/orca-stars-ios/wiki/Project-Charter)
 * [Statement of the Business Problem](https://github.com/MobileApps-Cascadia/orca-stars-ios/wiki/Statement-of-the-Business-Problem)
 * [User Scenarios](https://github.com/MobileApps-Cascadia/orca-stars-ios/wiki/User-Scenarios)
-* [View Elements](https://github.com/MobileApps-Cascadia/orca-stars-ios/wiki/View-Element-Definitions)
-### User Testing
-* [Testing Information](https://github.com/MobileApps-Cascadia/orca-stars-ios/wiki/User-Testing-Information)
