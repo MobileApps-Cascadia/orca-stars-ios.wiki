@@ -5,6 +5,7 @@ OrcaStars is creating a mobile app that will help them achieve their goal of pro
 
 The app contains the following sections:
 * Main menu
-* Restaurant icon leads to the restaurant menu screen
-* Restaurant Detail screen for individual restaurants
+* Main menu icon leads to the respective menu screen
+* Detail screen for individual restaurants
+* Detail Screen can go to Map view (only on physical devices)
 * About screen containing outside links to social media and website
