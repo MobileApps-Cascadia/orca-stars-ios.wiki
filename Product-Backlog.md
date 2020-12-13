@@ -1,7 +1,7 @@
 [Project Backlog](https://github.com/MobileApps-Cascadia/orca-stars-ios/blob/develop/Project%20Backlog.pdf)
 ## Issues
 | Issue Name | Description |
-|:------:|-------------|
+|------------|-------------|
 |Connect Restaurant Detail scene to Google Maps|Link the Directions button in the Restaurant Detail scene to Google Maps. (May also bring to specific locations).|
 |In-App Database|If API is unavailable, create a database with at least two businesses of each category|
 |In-App DB Support|If API is unavailable, change how the app grabs data to fill the business menus so that it grabs from the database instead of the data file|
