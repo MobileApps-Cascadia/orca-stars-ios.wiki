@@ -1,4 +1,3 @@
-[Project Backlog](https://github.com/MobileApps-Cascadia/orca-stars-ios/blob/develop/Project%20Backlog.pdf)
 | Issue Name | Description |
 |------------|-------------|
 |Fix Alpha release issues|Complete issues discovered through User Testing for the Alpha version of the app|
