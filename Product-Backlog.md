@@ -1,5 +1,4 @@
 [Project Backlog](https://github.com/MobileApps-Cascadia/orca-stars-ios/blob/develop/Project%20Backlog.pdf)
-## Issues
 | Issue Name | Description |
 |------------|-------------|
 |Connect Restaurant Detail scene to Google Maps|Link the Directions button in the Restaurant Detail scene to Google Maps. (May also bring to specific locations).|
